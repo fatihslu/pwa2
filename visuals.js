@@ -118,12 +118,17 @@ function getExerciseSVG(key) {
       <circle cx="144" cy="44" r="10" fill="url(#bodySkin)"/>
       <path d="M136 52 L82 78" stroke="url(#muscleHot)" stroke-width="12" stroke-linecap="round" filter="url(#muscleGlow)">${pulse}</path>
       <path d="M82 78 L76 110 L84 140" stroke="#475569" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <!-- Articulated 2-joint arm: shoulder fixed at (126,58) -->
       <g>
-        <line x1="126" y1="58" x2="120" y2="108" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
-        ${db(120, 112, 0)}
-        <animateTransform attributeName="transform" type="translate" values="0 0; -12 -26; -12 -26; 0 0" ${S4} dur="2.6s" repeatCount="indefinite"/>
+        <line x1="126" y1="58" x2="124" y2="86" stroke="#94A3B8" stroke-width="7.5" stroke-linecap="round"/>
+        <g>
+          <line x1="124" y1="86" x2="122" y2="114" stroke="#CBD5E1" stroke-width="6.5" stroke-linecap="round"/>
+          ${db(122, 118, 0)}
+          <animateTransform attributeName="transform" type="rotate" values="0 124 86; -52 124 86; -52 124 86; 0 124 86" ${S4} dur="2.6s" repeatCount="indefinite"/>
+        </g>
+        <animateTransform attributeName="transform" type="rotate" values="0 126 58; 52 126 58; 52 126 58; 0 126 58" ${S4} dur="2.6s" repeatCount="indefinite"/>
       </g>
-      <path d="M136 112 L122 86" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrowPro)"/>
+      <path d="M138 114 L122 88" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrowPro)"/>
       ${tag('SIRT & BICEPS', 28, 30)}
     `, 'Bent Over Row'),
 
@@ -132,11 +137,17 @@ function getExerciseSVG(key) {
       <circle cx="140" cy="44" r="9.5" fill="url(#bodySkin)"/>
       <path d="M132 52 L82 76" stroke="url(#muscleHot)" stroke-width="12" stroke-linecap="round" filter="url(#muscleGlow)">${pulse}</path>
       <path d="M82 76 L76 110 L84 140" stroke="#475569" stroke-width="9" stroke-linecap="round" fill="none"/>
-      <line x1="128" y1="54" x2="144" y2="80" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+      <!-- Support arm fixed on bench -->
+      <line x1="130" y1="54" x2="146" y2="80" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+      <!-- Working arm: shoulder fixed at (120,58), elbow at (118,86) -->
       <g>
-        <line x1="108" y1="62" x2="104" y2="110" stroke="#94A3B8" stroke-width="6.5" stroke-linecap="round"/>
-        ${db(104, 114, 0)}
-        <animateTransform attributeName="transform" type="translate" values="0 0; -6 -26; -6 -26; 0 0" ${S4} dur="2.5s" repeatCount="indefinite"/>
+        <line x1="120" y1="58" x2="118" y2="86" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
+        <g>
+          <line x1="118" y1="86" x2="116" y2="114" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+          ${db(116, 118, 0)}
+          <animateTransform attributeName="transform" type="rotate" values="0 118 86; -55 118 86; -55 118 86; 0 118 86" ${S4} dur="2.5s" repeatCount="indefinite"/>
+        </g>
+        <animateTransform attributeName="transform" type="rotate" values="0 120 58; 55 120 58; 55 120 58; 0 120 58" ${S4} dur="2.5s" repeatCount="indefinite"/>
       </g>
       ${tag('TEK KOL SIRT', 26, 30)}
     `, 'Tek Kol Row'),
@@ -146,12 +157,17 @@ function getExerciseSVG(key) {
       <circle cx="64" cy="118" r="9.5" fill="url(#bodySkin)"/>
       <ellipse cx="102" cy="120" rx="22" ry="8" fill="url(#muscleHot)" filter="url(#muscleGlow)">${pulse}</ellipse>
       <path d="M124 122 L152 96 L174 130" stroke="#475569" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <!-- Articulated press: shoulder fixed at (94,118), elbow at (94,88) -->
       <g>
-        <line x1="94" y1="118" x2="94" y2="68" stroke="#94A3B8" stroke-width="7.5" stroke-linecap="round"/>
-        ${db(94, 64, 0)}
-        <animateTransform attributeName="transform" type="translate" values="0 24; 0 -2; 0 -2; 0 24" ${S4} dur="2.6s" repeatCount="indefinite"/>
+        <line x1="94" y1="118" x2="94" y2="88" stroke="#94A3B8" stroke-width="7.5" stroke-linecap="round"/>
+        <g>
+          <line x1="94" y1="88" x2="94" y2="58" stroke="#CBD5E1" stroke-width="6.5" stroke-linecap="round"/>
+          ${db(94, 54, 0)}
+          <animateTransform attributeName="transform" type="rotate" values="75 94 88; 0 94 88; 0 94 88; 75 94 88" ${S4} dur="2.6s" repeatCount="indefinite"/>
+        </g>
+        <animateTransform attributeName="transform" type="rotate" values="-75 94 118; 0 94 118; 0 94 118; -75 94 118" ${S4} dur="2.6s" repeatCount="indefinite"/>
       </g>
-      <path d="M114 96 L114 66" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrowPro)"/>
+      <path d="M114 96 L114 64" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrowPro)"/>
       ${tag('GÖĞÜS & TRICEPS', 124, 34)}
     `, 'Zeminde Göğüs Press'),
 
@@ -161,9 +177,13 @@ function getExerciseSVG(key) {
       <line x1="74" y1="122" x2="126" y2="122" stroke="#475569" stroke-width="11" stroke-linecap="round"/>
       <path d="M126 122 L152 96 L174 130" stroke="#475569" stroke-width="9" stroke-linecap="round" fill="none"/>
       <g>
-        <line x1="94" y1="118" x2="94" y2="68" stroke="url(#muscleHot)" stroke-width="8" stroke-linecap="round" filter="url(#muscleGlow)">${pulse}</line>
-        ${db(94, 64, 90)}
-        <animateTransform attributeName="transform" type="translate" values="0 24; 0 -2; 0 -2; 0 24" ${S4} dur="2.5s" repeatCount="indefinite"/>
+        <line x1="94" y1="118" x2="94" y2="88" stroke="url(#muscleHot)" stroke-width="8" stroke-linecap="round" filter="url(#muscleGlow)">${pulse}</line>
+        <g>
+          <line x1="94" y1="88" x2="94" y2="58" stroke="#CBD5E1" stroke-width="6.5" stroke-linecap="round"/>
+          ${db(94, 54, 90)}
+          <animateTransform attributeName="transform" type="rotate" values="75 94 88; 0 94 88; 0 94 88; 75 94 88" ${S4} dur="2.5s" repeatCount="indefinite"/>
+        </g>
+        <animateTransform attributeName="transform" type="rotate" values="-75 94 118; 0 94 118; 0 94 118; -75 94 118" ${S4} dur="2.5s" repeatCount="indefinite"/>
       </g>
       ${tag('DAR TUTUŞ TRICEPS', 114, 34)}
     `, 'Dar Tutuş Zemin Press'),
@@ -304,12 +324,25 @@ function getExerciseSVG(key) {
       <path d="M113 94 L104 140 M127 94 L136 140" stroke="#475569" stroke-width="9" stroke-linecap="round"/>
       <circle cx="102" cy="54" r="8" fill="url(#muscleHot)" filter="url(#muscleGlow)">${pulse}</circle>
       <circle cx="138" cy="54" r="8" fill="url(#muscleHot)" filter="url(#muscleGlow)">${pulse}</circle>
+      <!-- Left articulated press -->
       <g>
-        <path d="M102 54 L90 28" stroke="#94A3B8" stroke-width="6.5" stroke-linecap="round"/>
-        <path d="M138 54 L150 28" stroke="#94A3B8" stroke-width="6.5" stroke-linecap="round"/>
-        ${db(88, 24, 0)}
-        ${db(152, 24, 0)}
-        <animateTransform attributeName="transform" type="translate" values="0 20; 0 -4; 0 -4; 0 20" ${S4} dur="2.6s" repeatCount="indefinite"/>
+        <line x1="102" y1="54" x2="100" y2="34" stroke="#94A3B8" stroke-width="6.5" stroke-linecap="round"/>
+        <g>
+          <line x1="100" y1="34" x2="98" y2="14" stroke="#CBD5E1" stroke-width="5.5" stroke-linecap="round"/>
+          ${db(98, 12, 0)}
+          <animateTransform attributeName="transform" type="rotate" values="75 100 34; 0 100 34; 0 100 34; 75 100 34" ${S4} dur="2.6s" repeatCount="indefinite"/>
+        </g>
+        <animateTransform attributeName="transform" type="rotate" values="-82 102 54; -10 102 54; -10 102 54; -82 102 54" ${S4} dur="2.6s" repeatCount="indefinite"/>
+      </g>
+      <!-- Right articulated press -->
+      <g>
+        <line x1="138" y1="54" x2="140" y2="34" stroke="#94A3B8" stroke-width="6.5" stroke-linecap="round"/>
+        <g>
+          <line x1="140" y1="34" x2="142" y2="14" stroke="#CBD5E1" stroke-width="5.5" stroke-linecap="round"/>
+          ${db(142, 12, 0)}
+          <animateTransform attributeName="transform" type="rotate" values="-75 140 34; 0 140 34; 0 140 34; -75 140 34" ${S4} dur="2.6s" repeatCount="indefinite"/>
+        </g>
+        <animateTransform attributeName="transform" type="rotate" values="82 138 54; 10 138 54; 10 138 54; 82 138 54" ${S4} dur="2.6s" repeatCount="indefinite"/>
       </g>
       ${tag('TÜM OMUZ', 164, 24)}
     `, 'Arnold Press'),
